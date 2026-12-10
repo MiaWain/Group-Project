@@ -45,9 +45,17 @@ li a:hover {
 .fil {
     background-color: rgb(231, 245, 255);
 }
+
 .head {
     padding-top: 20px;
-    padding-bottom: 5px;
+    padding-bottom: 5px;  
+    font-family: 'Palintino Linotype';
+    font-weight: 570;
+}
+
+.headfont {
+    font-family: 'Palintino Linotype';
+    font-weight: 570;
 }
 
 .mar {
@@ -70,11 +78,6 @@ li a:hover {
     word-spacing: 5px;
 }
 
-.headers {
-    font-family: 'Palintino Linotype';
-    font-weight: 570;
-}
-
 .bor {
     border: thin, line, black;
     padding-top: 30px;
@@ -82,6 +85,7 @@ li a:hover {
     padding-left: 50px;
     padding-right: 50px;
 }
+
 .ri {
     float: right;
     border: 5px, double, black;
@@ -90,7 +94,8 @@ li a:hover {
 .down {
   position: relative;
   width: 50%;
-  max-width: 200px;
+  max-width: 380px;
+  
 }
 
 .overlay {
@@ -99,7 +104,7 @@ li a:hover {
   background: rgb(0, 0, 0);
   background: rgba(0, 0, 0, 0.5); 
   color: #f1f1f1; 
-  width: 100%;
+  width: 94%;
   transition: .5s ease;
   opacity:0;
   color: white;
@@ -113,6 +118,7 @@ li a:hover {
 }
 /* End of Process CSS */
 
-.size {
-    size: 50;
+.buttonFont {
+    font-family: 'palintino linotype';
+    font-size: 20px;
 }
